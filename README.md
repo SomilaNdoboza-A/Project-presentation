@@ -154,9 +154,9 @@ The mock interview activity required me to introduce myself, explain how I see m
 
 **MY MOCK INTERVIEW**
 
-<video controls playsinline preload="metadata" width="100%" poster="assets/mock-interview-poster.jpg">
+<video controls width="100%">
   <source src="assets/mock-interview.mp4" type="video/mp4">
-  Your browser does not support embedded video. <a href="assets/mock-interview.mp4">Open the mock interview video</a>.
+  Your browser does not support the video tag.
 </video>
 
 *Mock interview recording · Somila Ndoboza*
