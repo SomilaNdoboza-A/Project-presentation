@@ -101,3 +101,18 @@ While converting, I found that the text copied from my original document had wor
 
 The CV now renders cleanly on my GitHub Pages site, and the plain-text file is just as readable as the published page. Because it is a text file in Git, every change is tracked and I can update it in minutes. I learned that Markdown rewards structure: when headings and lists are right, the formatting looks after itself. In future I will proofread text after any copy-and-paste and think about what personal information is safe to publish.
 
+
+
+# Evidence: GitHub Student Account
+
+My GitHub account is **[SomilaNdoboza-A](https://github.com/SomilaNdoboza-A)**. It holds my portfolio repository and my software projects.
+
+![Screenshot of my GitHub profile]({{ '/assets/img/github-student-account.png' | relative_url }})
+
+| Item | Details |
+|------|---------|
+| Username | SomilaNdoboza-A |
+| Profile | [github.com/SomilaNdoboza-A](https://github.com/SomilaNdoboza-A) |
+| Portfolio repository | [PRP-Github-Pages-](https://github.com/SomilaNdoboza-A/PRP-Github-Pages-) |
+
+
