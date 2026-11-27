@@ -1,0 +1,8 @@
+title: Somila Ndoboza
+description: Work Readiness Portfolio | Software Engineering student, CPUT
+theme: jekyll-theme-minima
+header_pages:
+  - cv.md
+  - github-account.md
+  - mock-interview.md
+  - github-pages.md

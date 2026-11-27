@@ -1,0 +1,82 @@
+---
+layout: page
+title: Curriculum Vitae
+permalink: /cv/
+---
+
+# SOMILA NDOBOZA
+
+062 643 5889 | [somilandoboza53@gmail.com](mailto:somilandoboza53@gmail.com) | Cape Town, South Africa | [github.com/SomilaNdoboza-A](https://github.com/SomilaNdoboza-A)
+
+---
+
+## SOFTWARE ENGINEER
+
+Motivated Software Engineering student with hands-on experience developing applications, working with databases, and troubleshooting technical problems across a range of independent and academic projects. Skilled in full-stack development, proficient in Java, Python, JavaScript, TypeScript, React, SQL, Git and GitHub, with practical exposure to Spring Boot and REST APIs. Combines a strong technical foundation with professional experience in technical support, bringing sharp troubleshooting, communication and problem-solving skills to every project.
+
+## PROFILE SUMMARY
+
+- Experienced in developing software projects end-to-end, from requirements and design through to testing and deployment.
+- Proficient in Java, Python, JavaScript, TypeScript, React, SQL, Git and GitHub, with practical exposure to Spring Boot and REST APIs.
+- Skilled at designing and managing relational databases, writing queries, and maintaining data integrity.
+- Experienced in identifying, diagnosing and resolving technical issues across applications, databases and system integrations.
+- Comfortable working in team-based development environments, collaborating on shared codebases using Git and GitHub.
+- Strong technical support background, with proven ability to communicate solutions clearly to both technical and non-technical users.
+- Detail-oriented and analytical, with a genuine interest in learning new technologies and building reliable software solutions.
+
+## CORE COMPETENCIES
+
+| | | |
+|---|---|---|
+| Application Development | Database Design & Management | REST API Development |
+| Object-Oriented Programming | Git & Version Control | Software Testing & Debugging |
+| Technical Troubleshooting | Cross-Team Collaboration | Problem-Solving & Analysis |
+
+## PROFESSIONAL EXPERIENCE
+
+### Desktop Engineer | WNS Global Services, Cape Town
+*June 2025 – June 2026*
+
+- Provided technical support and troubleshooting assistance for hardware, software and system-related issues.
+- Diagnosed technical problems and followed structured troubleshooting procedures to identify and resolve incidents.
+- Assisted users with software applications, system access and common desktop-related issues.
+- Logged, tracked and followed up on technical incidents to ensure they were handled efficiently.
+- Escalated complex technical issues when required and maintained clear communication throughout the process.
+- Worked effectively in a fast-paced environment while managing multiple technical support requests.
+
+### Sales Associate | TFG Home Store (@home), Cape Town
+*Nov 2024 – Feb 2025*
+
+- Delivered professional customer service in a fast-paced retail environment.
+- Managed customer enquiries and complaints effectively and professionally.
+- Demonstrated adaptability, teamwork and reliability across rotational shifts.
+
+## SOFTWARE DEVELOPMENT PROJECTS
+
+- **SafeBite / FoodChecker (Food Expiry & Pantry Management App):** Built a Spring Boot application with database integration to manage food products, expiry data and pantry records; used Git/GitHub for collaborative development.
+- **Student Residence Application:** Developed a mobile application with backend database integration, handling data flow and resolving user-input and data-handling issues.
+- **Database Design & Management System:** Designed and implemented a SQL database for structured data storage, querying and data integrity.
+- **E-Commerce Website:** Built an e-commerce website using HTML, CSS and JavaScript, implementing interactive UI features and debugging functionality.
+
+## EDUCATION & QUALIFICATIONS
+
+**Diploma in ICT – Application Development**  
+Cape Peninsula University of Technology (CPUT) | 2023 – 2026
+
+**Higher Certificate in ICT**  
+Cape Peninsula University of Technology (CPUT) | Completed 2023
+
+**National Senior Certificate (Matric)**  
+Kuils River Technical High School | Completed 2022
+
+## ADDITIONAL INFORMATION
+
+- Driver's Licence: Code 8
+
+## REFERENCES
+
+> References are available on request.
+
+---
+
+[Reflection on coding this CV in Markdown](../reflection-markdown) | [Back to portfolio](../)
