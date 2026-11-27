@@ -155,7 +155,7 @@ The mock interview activity required me to introduce myself, explain how I see m
 **MY MOCK INTERVIEW**
 
 <video controls width="100%">
-  <source src="assets/mock-interview.mp4" type="video/mp4">
+  <source src="assets/video/mock-interview.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
